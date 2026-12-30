@@ -212,6 +212,7 @@ const tvDraw = n => (g, w, h) => {
     g.lineWidth = 9; ['#2fae5a', '#2f7de0', '#35c8f0', '#ffd23f', '#ff6a2b', '#ff3fc0'].forEach((c, i) => { const a = i * Math.PI / 3 + Math.PI / 6, b = a + Math.PI / 3; g.strokeStyle = c; g.beginPath(); g.moveTo(350 + 42 * Math.cos(a), 92 + 42 * Math.sin(a)); g.lineTo(350 + 42 * Math.cos(b), 92 + 42 * Math.sin(b)); g.stroke(); });
     g.fillStyle = '#eafff8'; g.textAlign = 'center'; g.font = '52px "Racing Sans One",Impact,sans-serif'; g.fillText('6', 349, 111); g.textAlign = 'left';
     g.fillStyle = '#ffd95e'; g.font = '66px "Racing Sans One",Impact,sans-serif'; g.fillText('KHEXX', 410, 115, 205); g.fillStyle = '#eafff8'; g.font = '600 26px Rubik,sans-serif'; g.fillText('Channel six and a half', 308, 178, 315);
+    const tag = { her: 'Sarah', him: 'Dan' }[who] || who; g.font = '600 28px Rubik,sans-serif'; const tw = g.measureText(tag).width; g.fillStyle = '#ff5a4d'; g.fillRect(306, 214, tw + 30, 48); g.fillStyle = '#2a0502'; g.fillText(tag, 321, 248);
   }
   g.fillStyle = '#fff6d8'; g.fillRect(0, 262, w, 68); g.fillStyle = '#0b3f47'; g.font = '600 27px Rubik,sans-serif'; g.fillText(line, 18, 305, w - 36);
 };
